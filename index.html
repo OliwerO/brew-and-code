@@ -40,6 +40,52 @@
       max-width: 500px;
     }
 
+    .menu {
+      padding: 4rem 1rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .menu h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      letter-spacing: 0.05em;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .menu-card {
+      background: #1a1a2e;
+      border: 1px solid #2a2a4a;
+      border-radius: 12px;
+      padding: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .menu-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .menu-card .description {
+      color: #b0b0b0;
+      font-size: 0.9rem;
+    }
+
+    .menu-card .price {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #e0c097;
+      white-space: nowrap;
+    }
+
     @media (min-width: 768px) {
       .hero h1 {
         font-size: 5rem;
@@ -47,6 +93,20 @@
 
       .hero p {
         font-size: 1.5rem;
+      }
+
+      .menu h2 {
+        font-size: 2.5rem;
+      }
+
+      .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .menu-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
       }
     }
   </style>
@@ -57,6 +117,33 @@
     <h1>Brew &amp; Code</h1>
     <p>Fuel your code with perfect brews ☕💻</p>
   </header>
+
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div>
+          <h3>Espresso</h3>
+          <p class="description">Bold, rich, no nonsense</p>
+        </div>
+        <span class="price">$4</span>
+      </div>
+      <div class="menu-card">
+        <div>
+          <h3>Latte</h3>
+          <p class="description">Smooth, creamy, classic</p>
+        </div>
+        <span class="price">$5</span>
+      </div>
+      <div class="menu-card">
+        <div>
+          <h3>Code Fuel</h3>
+          <p class="description">Double shot, pure focus</p>
+        </div>
+        <span class="price">$6</span>
+      </div>
+    </div>
+  </section>
 
 </body>
 </html>
